@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Story Called Sara ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ font-family:Poppins,sans-serif;
+ background:#fffafb;color:#49333d;
+}
+nav{
+ position:sticky;top:0;z-index:10;
+ display:flex;justify-content:space-between;
+ align-items:center;padding:18px 7%;
+ background:#fff8faeF;
+ border-bottom:1px solid #f7e3eb;
+}
+.logo{font:600 25px 'Playfair Display';color:#d8759a}
+nav a{font-size:11px;color:#694b59;text-decoration:none;margin-left:13px}
+.hero{
+ min-height:90vh;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;text-align:center;
+ padding:40px 20px;
+ background:linear-gradient(140deg,#fff7fa,#f9dce8,#fffafa);
+}
+.hero small{letter-spacing:4px;color:#bd7893}
+.hero h1{font:600 clamp(45px,10vw,85px) 'Playfair Display';margin:25px 0}
+.hero h1 span{color:#db83a4;font-style:italic}
+.hero p{max-width:500px;color:#987e89;line-height:2;font-size:13px}
+.btn{
+ display:inline-block;margin-top:30px;padding:13px 27px;
+ border-radius:30px;background:#dc86a5;color:white;
+ text-decoration:none;font-size:12px;transition:.3s;
+}
+.btn:hover{transform:translateY(-4px);background:#c76e90}
+section{padding:85px 8%}
+.heading{text-align:center;margin-bottom:50px}
+.heading h2{font:500 39px 'Playfair Display';color:#634453}
+.heading p{color:#a58a96;font-size:12px;margin-top:10px}
+.timeline{max-width:800px;margin:auto;position:relative}
+.timeline:before{
+ content:"";position:absolute;left:50%;top:0;bottom:0;
+ width:2px;background:#efc1d1;
+}
+.event{
+ width:50%;padding:15px 35px;position:relative;
+ opacity:0;transform:translateY(25px);transition:.8s;
+}
+.event.show{opacity:1;transform:translateY(0)}
+.event:nth-child(odd){text-align:right}
+.event:nth-child(even){margin-left:50%}
+.event:after{
+ content:"♡";position:absolute;top:15px;
+ color:#d8759a;font-size:23px;
+}
+.event:nth-child(odd):after{right:-13px}
+.event:nth-child(even):after{left:-13px}
+.year{font-size:11px;letter-spacing:3px;color:#d8759a}
+.event h3{font:500 25px 'Playfair Display';margin:10px 0}
+.event p{font-size:12px;line-height:2;color:#9b8490}
+.photo{
+ width:100%;max-width:250px;height:175px;
+ object-fit:cover;border:6px solid white;
+ border-radius:12px;margin-top:15px;
+ box-shadow:0 5px 20px #eacbd6;
+}
+.pink{background:#fff1f6}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:20px;max-width:950px;margin:auto;
+}
+.card{
+ background:white;padding:30px 20px;text-align:center;
+ border-radius:17px;box-shadow:0 8px 25px #eacbd633;
+ transition:.3s;
+}
+.card:hover{transform:translateY(-7px)}
+.card .emoji{font-size:30px}
+.card h3{font:500 22px 'Playfair Display';margin:15px 0}
+.card p{font-size:12px;color:#987e89;line-height:1.9}
+.about{
+ max-width:650px;margin:auto;text-align:center;
+ line-height:2.2;color:#987e89;font-size:13px;
+}
+.letter{
+ max-width:650px;margin:auto;background:white;
+ border:1px solid #f3dce5;border-radius:16px;
+ padding:40px;text-align:center;
+ box-shadow:0 10px 30px #eacbd633;
+}
+.letter h2{font:500 32px 'Playfair Display';color:#d8759a;margin-bottom:20px}
+.letter p{font-size:13px;color:#987e89;line-height:2.2;margin-bottom:12px}
+footer{
+ text-align:center;padding:30px;background:#fff1f6;
+ color:#a77e8f;font-size:11px;
+}
+@media(max-width:600px){
+ nav{padding:15px 4%}
+ nav a{font-size:9px;margin-left:7px}
+ .timeline:before{left:10px}
+ .event,.event:nth-child(odd),.event:nth-child(even){
+ width:100%;margin-left:0;text-align:left;
+ padding-left:38px;padding-right:0;
+ }
+ .event:nth-child(odd):after,.event:nth-child(even):after{left:0;right:auto}
+ section{padding:65px 6%}
+ .letter{padding:25px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">Sara ♡</div>
+ <div>
+  <a href="#story">Story</a>
+  <a href="#dreams">Dreams</a>
+  <a href="#letter">Letter</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <small>WELCOME TO MY LITTLE UNIVERSE</small>
+ <h1>A Story Called <span>Sara.</span></h1>
+ <p>
+  Not just a timeline, but a collection of moments,
+  dreams, lessons and little things that make me who I am.
+ </p>
+ <a class="btn" href="#story">Discover My Story ♡</a>
+</header>
+
+<section id="story">
+ <div class="heading">
+  <h2>My Journey</h2>
+  <p>Every chapter has a meaning.</p>
+ </div>
+
+ <div class="timeline">
+  <div class="event">
+   <div class="year">THE BEGINNING</div>
+   <h3>Once Upon a Time</h3>
+   <p>Every beautiful story starts somewhere. Here's where mine began.</p>
+   <img class="photo" src="1797624432156.jpg" alt="Sara's photo">
+  </div>
+
+  <div class="event">
+   <div class="year">THE SCHOOL ERA</div>
+   <h3>Learning & Growing</h3>
+   <p>Little victories, unforgettable memories and dreams getting bigger.</p>
+  </div>
+
+  <div class="event">
+   <div class="year">THE UNIVERSITY ERA</div>
+   <h3>A New Chapter</h3>
+   <p>Mathematics, challenges, discoveries and endless possibilities.</p>
+  </div>
+
+  <div class="event">
+   <div class="year">2026 — NOW</div>
+   <h3>Becoming Me</h3>
+   <p>Growing, learning, improving and creating my own path.</p>
+  </div>
+
+  <div class="event">
+   <div class="year">2027 & BEYOND</div>
+   <h3>To Be Continued...</h3>
+   <p>The best chapters are still waiting to be written.</p>
+  </div>
+ </div>
+</section>
+
+<section class="pink" id="dreams">
+ <div class="heading">
+  <h2>Dreams & Goals</h2>
+  <p>A little list of things I'm chasing.</p>
+ </div>
+ <div class="cards">
+  <div class="card">
+   <div class="emoji">🎓</div>
+   <h3>Academic Era</h3>
+   <p>Learning more and achieving academic excellence.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🌍</div>
+   <h3>Explore</h3>
+   <p>Discovering the world and new opportunities.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">📚</div>
+   <h3>Knowledge</h3>
+   <p>Improving my English and learning new skills.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">✨</div>
+   <h3>Big Dreams</h3>
+   <p>Turning ambitions into beautiful realities.</p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="heading">
+  <h2>A Little About Me</h2>
+  <p>More than words, a little piece of my world.</p>
+ </div>
+ <div class="about">
+  A curious mind, a heart full of dreams,
+  a love for mathematics, learning and discovering.
+  I believe in growth, quiet determination
+  and becoming a better version of myself every day.
+ </div>
+</section>
+
+<section class="pink" id="letter">
+ <div class="letter">
+  <h2>Dear Future Sara ♡</h2>
+  <p>
+   I hope you're proud of how far you've come.
+   I hope you never stopped dreaming,
+   learning or believing in yourself.
+  </p>
+  <p>
+   Remember where you started.
+   Celebrate how much you've grown.
+   Keep writing your story.
+  </p>
+  <p><strong>With love, Sara from the past.</strong></p>
+ </div>
+</section>
+
+<footer>
+ Made with love & a little bit of code ♡
+ <br><br>© 2027 — A Story Called Sara
+</footer>
+
+<script>
+const events=document.querySelectorAll('.event');
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+  }
+ });
+},{threshold:0.15});
+events.forEach(event=>observer.observe(event));
+</script>
+
+</body>
+</html>
+ 
